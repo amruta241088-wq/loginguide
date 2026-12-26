@@ -1,7 +1,7 @@
 # Login User Guide
 
 ## Introduction
-This guide explains helps users access their accounts securely
+This guide helps users access their accounts securely.
 
 ## Steps to Login
 1. Open the application.
