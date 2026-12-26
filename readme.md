@@ -10,4 +10,4 @@ This guide helps users access their accounts securely.
 4. Click Login.
 
 ## Troubleshooting
-If login fails, check your username and password.
+If login fails, check your username.
